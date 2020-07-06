@@ -4,10 +4,10 @@ After launching pollenisator client and opening a database, you will face this u
 
 6 menus are available on the left:
 
-1. [Main View](https://github.com/Algosecure/Pollenisator/wiki/How-to-use/User-Interface-Description/Main-View)
-2. [Summary](https://github.com/Algosecure/Pollenisator/wiki/How-to-use/User-Interface-Description/Summary)
-3. [Commands](https://github.com/Algosecure/Pollenisator/wiki/How-to-use/User-Interface-Description/Commands)
-4. [Scan](https://github.com/Algosecure/Pollenisator/wiki/How-to-use/User-Interface-Description/Scan)
-5. [Report](https://github.com/Algosecure/Pollenisator/wiki/How-to-use/User-Interface-Description/Report)
-6. [Settings](https://github.com/Algosecure/Pollenisator/wiki/How-to-use/User-Interface-Description/Settings)
+1. [Main View](https://github.com/Algosecure/Pollenisator/wiki/User-Interface-Description/Main-View)
+2. [Summary](https://github.com/Algosecure/Pollenisator/wiki/User-Interface-Description/Summary)
+3. [Commands](https://github.com/Algosecure/Pollenisator/wiki/User-Interface-Description/Commands)
+4. [Scan](https://github.com/Algosecure/Pollenisator/wiki/User-Interface-Description/Scan)
+5. [Report](https://github.com/Algosecure/Pollenisator/wiki/User-Interface-Description/Report)
+6. [Settings](https://github.com/Algosecure/Pollenisator/wiki/User-Interface-Description/Settings)
 

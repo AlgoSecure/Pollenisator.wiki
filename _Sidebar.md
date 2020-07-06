@@ -5,26 +5,26 @@
   * [Quick start with docker install](https://github.com/Algosecure/Pollenisator/wiki/QuickStart)
 
 * **How to setup**
-  * [Overview](https://github.com/Algosecure/Pollenisator/wiki/How-to-setup/Overview)
-  * [Install Server (Docker)](https://github.com/Algosecure/Pollenisator/wiki/How-to-setup/Install-Server)
-    * [Manual Mongo install](https://github.com/Algosecure/Pollenisator/wiki/How-to-setup/Install-Server/Install-Mongo)
-    * [Manual SFTP install](https://github.com/Algosecure/Pollenisator/wiki/How-to-setup/Install-Server/Install-SFTP)
-  * [Install Client](https://github.com/Algosecure/Pollenisator/wiki/How-to-setup/Install-Client)
-  * [Install Workers (Docker)](https://github.com/Algosecure/Pollenisator/wiki/How-to-setup/Install-Workers)
-    * [Install Workers (Manual)](https://github.com/Algosecure/Pollenisator/wiki/How-to-setup/Install-Workers/Manual)
-  * [Configuration](https://github.com/Algosecure/Pollenisator/wiki/How-to-setup/Configuration)
+  * [Overview](https://github.com/Algosecure/Pollenisator/wiki/Overview)
+  * [Install Server (Docker)](https://github.com/Algosecure/Pollenisator/wiki/Install-Server)
+    * [Manual Mongo install](https://github.com/Algosecure/Pollenisator/wiki/Install-Server/Install-Mongo)
+    * [Manual SFTP install](https://github.com/Algosecure/Pollenisator/wiki/Install-Server/Install-SFTP)
+  * [Install Client](https://github.com/Algosecure/Pollenisator/wiki/Install-Client)
+  * [Install Workers (Docker)](https://github.com/Algosecure/Pollenisator/wiki/Install-Workers)
+    * [Install Workers (Manual)](https://github.com/Algosecure/Pollenisator/wiki/Install-Workers/Manual)
+  * [Configuration](https://github.com/Algosecure/Pollenisator/wiki/Configuration)
 
 * **How to run**
-  * [Start server](https://github.com/Algosecure/Pollenisator/wiki/How-to-run/Start-Server)
-  * [Start workers](https://github.com/Algosecure/Pollenisator/wiki/How-to-run/Start-Workers)
-  * [Start clients](https://github.com/Algosecure/Pollenisator/wiki/How-to-run/Start-Clients)
+  * [Start server](https://github.com/Algosecure/Pollenisator/wiki/Start-Server)
+  * [Start workers](https://github.com/Algosecure/Pollenisator/wiki/Start-Workers)
+  * [Start clients](https://github.com/Algosecure/Pollenisator/wiki/Start-Clients)
 
 * **How to use**
-  * [Create a new database](https://github.com/Algosecure/Pollenisator/wiki/How-to-use/Create-Database)
-  * [Start an automatic scan](https://github.com/Algosecure/Pollenisator/wiki/How-to-use/Auto-scan)
-  * [Pentest !](https://github.com/Algosecure/Pollenisator/wiki/How-to-use/Pentest)
-  * [Filter bar](https://github.com/Algosecure/Pollenisator/wiki/How-to-use/Filter-bar)
-  * [Report creation](https://github.com/Algosecure/Pollenisator/wiki/How-to-use/Report)
+  * [Create a new database](https://github.com/Algosecure/Pollenisator/wiki/Create-Database)
+  * [Start an automatic scan](https://github.com/Algosecure/Pollenisator/wiki/Auto-scan)
+  * [Pentest !](https://github.com/Algosecure/Pollenisator/wiki/Pentest)
+  * [Filter bar](https://github.com/Algosecure/Pollenisator/wiki/Filter-bar)
+  * [Report creation](https://github.com/Algosecure/Pollenisator/wiki/Report)
 * **Administrator use**
   * [Global settings](https://github.com/Algosecure/Pollenisator/wiki/Administrator-use/Global-settings)
   * [Add new commands](https://github.com/Algosecure/Pollenisator/wiki/Administrator-use/Setup-Commands)
