@@ -1,0 +1,67 @@
+# Quick start
+
+**Warning**: This docker is not safe to use if exposed to malicious attackers. The database is not secured so anyone that can connect to your docker will be able to execute code in the docker and see the results of any security tool done previously on this worker.
+
+**Warning 2**: This section name should be easy start, not quick start. The docker is quite slow to build as it will have to install a set of security tool as well as a mongo and sftp server. (6 minutes with a high speed fiber connection)
+
+## Install Server
+
+Install the [server (docker mode)](https://dev.algosecure.fr/BarreF/Pollenisator/wikis/How-to-setup/Install-Server)
+
+And run it with the following command and replace `<SFTP_PORT>` with any available port on your machine.
+
+`$ docker run -p <SFTP_PORT>:22 -p 27017:27017 -d pollenisatorserver`
+
+## Install worker
+
+Install the [worker (docker mode)](https://dev.algosecure.fr/BarreF/Pollenisator/wikis/How-to-setup/Install-Workers)
+
+Then run it 
+
+`$ docker run ---net=host -ti pollenisator /bin/bash`
+
+And edit the config/client.cfg file with the following informations
+
+`$ nano config/client.cfg`
+
+```
+{
+"host":"127.0.0.1",
+"mongo_port":"27017",
+"sftp_port":"<SFTP_PORT>",
+"ssl":"False",
+"user":"",
+"password":"",
+"sftp_user":"pollenisator",
+"sftp_password":"pollenisator123"
+}
+
+```
+
+**Note:** replace `<SFTP_PORT>` with the port given in the server build
+
+Then, run the worker
+
+`$ ./startWorker.sh`
+
+## Install and run the client
+
+In another terminal, go to the pollenisator folder and [install the client](https://dev.algosecure.fr/BarreF/Pollenisator/wikis/How-to-setup/Install-Client)
+
+Then run it
+
+`$ python3 pollenisator.py`
+
+Connect to the server with:
+* Host : 127.0.0.1 if the docker was run on your machine
+* Mongo Port : 27017
+* SSL : Uncheck
+* Mongo username : _empty_
+* Mongo password : _empty_
+* SFTP Port : <SFTP_PORT>
+* SFTP username : pollenisator
+* SFTP password : pollenisator123
+
+**Note:** replace `<SFTP_PORT>` with the port given in the server build
+
+If it is the first run, accept when a popup asks you to import the default command set.
