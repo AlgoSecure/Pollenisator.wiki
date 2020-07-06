@@ -20,7 +20,7 @@ First clone the git repo:
 
 `$ cd Pollenisator/server`
 
-To build the docker, use this command (**DO NOT** forget to change the SSHPASSWORD argument):
+To build the docker, use this command (**CHANGE** the SSHPASSWORD argument):
 
 `docker build --build-arg SSHPASSWORD=pollenisator123 -t pollenisatorserver . --no-cache`
 
