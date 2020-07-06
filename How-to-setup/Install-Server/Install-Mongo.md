@@ -73,11 +73,11 @@ Generate the certificates with your server's domain
 
 And Duplicate the CA.pem and client.pem file on each of the clients Pollenisator/ssl/ folder
 
-For example, I will do this using scp from the client machine Pollenisator/ssl/ folder and copy the CA.pem and client.pem from my server which has the ip 10.0.0.127 and a user named alogsecure.
+For example, I will do this using scp from the client machine Pollenisator/ssl/ folder and copy the CA.pem and client.pem from my server which has the ip 10.0.0.1 and a user named Kevin.
 
-`$ scp algosecure@10.0.0.127:~/Pollenisator/ssl/client.pem .`
+`$ scp Kevin@10.0.0.1:~/Pollenisator/ssl/client.pem .`
 
-`$ scp algosecure@10.0.0.127:~/Pollenisator/ssl/ca.pem .`
+`$ scp Kevin@10.0.0.1:~/Pollenisator/ssl/ca.pem .`
 
 After generating the .pem files, now you can run mongod with the custom script startServices.sh
 
