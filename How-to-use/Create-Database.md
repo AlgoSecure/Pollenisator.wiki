@@ -1,7 +1,7 @@
 # Connect to server
 
 When opening pollenisator, if your settings do not allow you to connect, this form will open.
-<p align="center"><img src="https://dev.algosecure.fr/BarreF/Pollenisator/wikis/uploads/1fda739b7647e99f304386dfab67c260/connection_dialog.png"/></p>
+<p align="center"><img src="https://github.com/Algosecure/Pollenisator/wikis/uploads/1fda739b7647e99f304386dfab67c260/connection_dialog.png"/></p>
 Fill it with the settings chosen during server installation. If you used the server docker, the above settings should work. Use the SFTP password provided in the docker build phase.
 
 

@@ -4,7 +4,7 @@ A worker is supposed to have a set of tools ready to use. Each of this tool may 
 
 First, clone the Pollenisator repo if not done already
 
-`$ git clone https://dev.algosecure.fr/BarreF/Pollenisator.git`
+`$ git clone https://github.com/Algosecure/Pollenisator.git`
 
 `$ cd Pollenisator`
 
@@ -22,4 +22,4 @@ If you get an error, try:
 
 # Install tools
 
-Pollenisator come with plugins and commands. If you want to use them, you have to install [those tools](https://dev.algosecure.fr/BarreF/Pollenisator/wikis/Default-tools)
+Pollenisator come with plugins and commands. If you want to use them, you have to install [those tools](https://github.com/Algosecure/Pollenisator/wikis/Default-tools)

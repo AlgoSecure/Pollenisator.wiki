@@ -65,7 +65,7 @@ mongo -u admin -p --authenticationDatabase admin
 
  if not done yet, clone Pollenisator to the directory of you choice (~ in our case)
 
-`$ cd ~ && $ git clone https://dev.algosecure.fr/BarreF/Pollenisator.git && cd Pollenisator/ssl`
+`$ cd ~ && $ git clone https://github.com/Algosecure/Pollenisator.git && cd Pollenisator/ssl`
 
 Generate the certificates with your server's domain
 

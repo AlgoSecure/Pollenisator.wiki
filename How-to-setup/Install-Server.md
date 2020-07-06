@@ -16,7 +16,7 @@ If you need a long-term install, or more secure, jump to the second section of t
 
 First clone the git repo:
 
-`$ git clone https://dev.algosecure.fr/BarreF/Pollenisator.git`
+`$ git clone https://github.com/Algosecure/Pollenisator.git`
 
 `$ cd Pollenisator/server`
 
@@ -36,6 +36,6 @@ sftp_port:<DESIRED_SFTP_PORT>
 
 # Manual Install
 
-[Install Mongo](https://dev.algosecure.fr/BarreF/Pollenisator/wikis/How-to-setup/Install-Server/Install-Mongo)
+[Install Mongo](https://github.com/Algosecure/Pollenisator/wikis/How-to-setup/Install-Server/Install-Mongo)
 
-[Install SFTP](https://dev.algosecure.fr/BarreF/Pollenisator/wikis/How-to-setup/Install-Server/Install-SFTP)
+[Install SFTP](https://github.com/Algosecure/Pollenisator/wikis/How-to-setup/Install-Server/Install-SFTP)

@@ -16,7 +16,7 @@ Then install these packages:
 
 If not cloned yet, clone it:
 
-`$ git clone https://dev.algosecure.fr/BarreF/Pollenisator.git`
+`$ git clone https://github.com/Algosecure/Pollenisator.git`
 
 `$ cd Pollenisator`
 
