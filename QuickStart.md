@@ -6,7 +6,7 @@
 
 ## Install Server
 
-Install the [server (docker mode)](https://github.com/Algosecure/Pollenisator/wikis/How-to-setup/Install-Server)
+Install the [server (docker mode)](https://github.com/Algosecure/Pollenisator/wiki/How-to-setup/Install-Server)
 
 And run it with the following command and replace `<SFTP_PORT>` with any available port on your machine.
 
@@ -14,7 +14,7 @@ And run it with the following command and replace `<SFTP_PORT>` with any availab
 
 ## Install worker
 
-Install the [worker (docker mode)](https://github.com/Algosecure/Pollenisator/wikis/How-to-setup/Install-Workers)
+Install the [worker (docker mode)](https://github.com/Algosecure/Pollenisator/wiki/How-to-setup/Install-Workers)
 
 Then run it 
 
@@ -46,7 +46,7 @@ Then, run the worker
 
 ## Install and run the client
 
-In another terminal, go to the pollenisator folder and [install the client](https://github.com/Algosecure/Pollenisator/wikis/How-to-setup/Install-Client)
+In another terminal, go to the pollenisator folder and [install the client](https://github.com/Algosecure/Pollenisator/wiki/How-to-setup/Install-Client)
 
 Then run it
 

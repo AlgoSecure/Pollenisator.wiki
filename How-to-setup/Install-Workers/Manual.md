@@ -22,4 +22,4 @@ If you get an error, try:
 
 # Install tools
 
-Pollenisator come with plugins and commands. If you want to use them, you have to install [those tools](https://github.com/Algosecure/Pollenisator/wikis/Default-tools)
+Pollenisator come with plugins and commands. If you want to use them, you have to install [those tools](https://github.com/Algosecure/Pollenisator/wiki/Default-tools)

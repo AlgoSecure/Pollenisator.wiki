@@ -10,7 +10,7 @@ The worker calls a plugin according to its tool configuration json file.
 
 To create a new plugin, it is highly recommanded to start from an existing plugin close in terms of functionality rather than starting from nothing.
 
-Refer to the Developer's zone and [code snippetø](https://github.com/Algosecure/Pollenisator/wikis/Administrator-use/Code-Snippets) to create objects.
+Refer to the Developer's zone and [code snippetø](https://github.com/Algosecure/Pollenisator/wiki/Administrator-use/Code-Snippets) to create objects.
 
 # Mandatory functions (With the nmap plugin as example)
 

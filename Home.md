@@ -1,6 +1,6 @@
 ![pollenisator_flat](uploads/1e17b6e558bec07767eb12506ed6b2bf/pollenisator_flat.png)
 **Pollenisator** 
-Short version : Pollensiator is a tool aiming to assist pentesters and auditor automating the use of some tools/scripts and keep track of them.
+Short version : Pollenisator is a tool aiming to assist pentesters and auditor automating the use of some tools/scripts and keep track of them.
 
   * Written in python 3
   * Provides a modelisation of "pentest objects" : Scope, Hosts, Ports, Commands, Tools etc.
