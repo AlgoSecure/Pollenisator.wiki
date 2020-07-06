@@ -36,6 +36,6 @@ sftp_port:<DESIRED_SFTP_PORT>
 
 # Manual Install
 
-[Install Mongo](https://github.com/Algosecure/Pollenisator/wiki/Install-Server/Install-Mongo)
+[Install Mongo](https://github.com/Algosecure/Pollenisator/wiki/Install-Mongo)
 
-[Install SFTP](https://github.com/Algosecure/Pollenisator/wiki/Install-Server/Install-SFTP)
+[Install SFTP](https://github.com/Algosecure/Pollenisator/wiki/Install-SFTP)

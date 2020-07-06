@@ -7,11 +7,11 @@
 * **How to setup**
   * [Overview](https://github.com/Algosecure/Pollenisator/wiki/Overview)
   * [Install Server (Docker)](https://github.com/Algosecure/Pollenisator/wiki/Install-Server)
-    * [Manual Mongo install](https://github.com/Algosecure/Pollenisator/wiki/Install-Server/Install-Mongo)
-    * [Manual SFTP install](https://github.com/Algosecure/Pollenisator/wiki/Install-Server/Install-SFTP)
+    * [Manual Mongo install](https://github.com/Algosecure/Pollenisator/wiki/Install-Mongo)
+    * [Manual SFTP install](https://github.com/Algosecure/Pollenisator/wiki/Install-SFTP)
   * [Install Client](https://github.com/Algosecure/Pollenisator/wiki/Install-Client)
   * [Install Workers (Docker)](https://github.com/Algosecure/Pollenisator/wiki/Install-Workers)
-    * [Install Workers (Manual)](https://github.com/Algosecure/Pollenisator/wiki/Install-Workers/Manual)
+    * [Install Workers (Manual)](https://github.com/Algosecure/Pollenisator/wiki/Manual)
   * [Configuration](https://github.com/Algosecure/Pollenisator/wiki/Configuration)
 
 * **How to run**
@@ -26,14 +26,14 @@
   * [Filter bar](https://github.com/Algosecure/Pollenisator/wiki/Filter-bar)
   * [Report creation](https://github.com/Algosecure/Pollenisator/wiki/Report)
 * **Administrator use**
-  * [Global settings](https://github.com/Algosecure/Pollenisator/wiki/Administrator-use/Global-settings)
-  * [Add new commands](https://github.com/Algosecure/Pollenisator/wiki/Administrator-use/Setup-Commands)
-  * [Plugins](https://github.com/Algosecure/Pollenisator/wiki/Administrator-use/Plugins)
-  * [Create a new Office template](https://github.com/Algosecure/Pollenisator/wiki/Administrator-use/Report-Creation)
+  * [Global settings](https://github.com/Algosecure/Pollenisator/wiki/Global-settings)
+  * [Add new commands](https://github.com/Algosecure/Pollenisator/wiki/Setup-Commands)
+  * [Plugins](https://github.com/Algosecure/Pollenisator/wiki/Plugins)
+  * [Create a new Office template](https://github.com/Algosecure/Pollenisator/wiki/Report-Creation)
 
 * **Developer's zone**
-  * [Database schema](https://github.com/Algosecure/Pollenisator/wiki/Administrator-use/Database)
-  * [Code snippets](https://github.com/Algosecure/Pollenisator/wiki/Administrator-use/Code-Snippets)
+  * [Database schema](https://github.com/Algosecure/Pollenisator/wiki/Database)
+  * [Code snippets](https://github.com/Algosecure/Pollenisator/wiki/Code-Snippets)
 * **Recommended tools**
   * [Default Tools](https://github.com/Algosecure/Pollenisator/wiki/Default-tools)
 

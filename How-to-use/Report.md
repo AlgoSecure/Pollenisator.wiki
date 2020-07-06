@@ -15,7 +15,7 @@ Review security defects in the Report tab
 
 First, enter the client's name and contract name on the provided fields.
 
-Then choose a Template ([See Template creation section](https://github.com/Algosecure/Pollenisator/wiki/Administrator-use/Report-Creation) to create one if you do not like the default one)
+Then choose a Template ([See Template creation section](https://github.com/Algosecure/Pollenisator/wiki/Report-Creation) to create one if you do not like the default one)
 
 And finally click the export button.
 

@@ -17,7 +17,7 @@ This step is mandatory to run the command:
 
 # Create a more advanced plugin for your new command
 
-Follow https://github.com/Algosecure/Pollenisator/wiki/Administrator-use/Plugins
+Follow https://github.com/Algosecure/Pollenisator/wiki/Plugins
 
 
 Optionally, insert your command in an existing **command group** or  create one.
