@@ -14,6 +14,8 @@ It is supposed to be used for testing or simple needs.
 
 If you need a long-term install, or more secure, jump to the second section of this page [Manual install](#Manual)
 
+Consider using docker volumes for persistency.
+
 First clone the git repo:
 
 `$ git clone https://github.com/Algosecure/Pollenisator.git`
@@ -23,6 +25,12 @@ First clone the git repo:
 To build the docker, use this command (**CHANGE** the SSHPASSWORD argument):
 
 `docker build --build-arg SSHPASSWORD=pollenisator123 -t pollenisatorserver . --no-cache`
+
+Then run it with the following command (add **--net=host** after run if you want to connect from localhost to localhost):
+
+`docker run pollenisatorserver`
+
+On clients and workers, you will have to edit your client.cfg files to use the running server
 
 Finally, copy the `config/clientSample.cfg` configuration file : 
 
