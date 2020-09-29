@@ -1,6 +1,6 @@
 # Quick start
 
-**Warning**: This docker is not safe to use if exposed to malicious attackers. The database is not secured so anyone that can connect to your docker will be able to execute code in the docker and see the results of any security tool done previously on this worker.
+**Warning**: Server docker install is not safe to use if exposed to malicious attackers. The database is not password protected so anyone that can connect to your docker will be able to execute code in the docker and see the results of any security tool done previously on this worker.
 
 **Warning 2**: This section name should be easy start, not quick start. The docker is quite slow to build as it will have to install a set of security tool as well as a mongo and sftp server. (6 minutes with a high speed fiber connection)
 
