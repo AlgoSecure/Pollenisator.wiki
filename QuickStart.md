@@ -33,12 +33,12 @@ And edit the config/client.cfg file with the following informations
 "user":"",
 "password":"",
 "sftp_user":"pollenisator",
-"sftp_password":"pollenisator123"
+"sftp_password":"<SFTP_PASSWORD>"
 }
 
 ```
 
-**Note:** replace `<SFTP_PORT>` with the port given in the server build
+**Note:** replace `<SFTP_PORT>` and `<SFTP_PASSWORD>`  with the port and SSHPASSWORD given in the server build
 
 Then, run the worker
 
