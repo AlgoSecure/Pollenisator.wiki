@@ -25,7 +25,7 @@ Run the docker and allow docker to access your graphical session:
 
 ```
 xhost +local:docker
-docker run --env="DISPLAY" --volume="$HOME/.Xauthority:/root/.Xauthority:rw" -v /tmp/.X11-unix/X0:/tmp/.X11-unix/X0 -d allinone-pollenisator
+docker run --env="DISPLAY" -v "`pwd`/results":/etc/Pollenisator/files/results --volume="$HOME/.Xauthority:/root/.Xauthority:rw" -v /tmp/.X11-unix/X0:/tmp/.X11-unix/X0 -d allinone-pollenisator
 ```
 
 You are good to go =)
