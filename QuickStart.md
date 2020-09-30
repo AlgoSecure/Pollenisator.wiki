@@ -16,13 +16,21 @@ Go to All in one directory
 
 `$ cd Pollenisator/AllInOne`
 
+Choose 2 free ports on your localhost for SFTP and mongo protocol (default 2222 and 27017).
+
+Edit worker configuration file:
+
+`$ nano config/client.cfg`
+
+And edit **mongo_port** and **sftp_port** accordingly
+
 Build the AllInOne docker:
 
 `$ docker build -t allinone-pollenisator .`
 
-Run the docker and allow docker to access your graphical session:
+Run the docker, replace <SFTP_PORT> and <MONGO_PORT> to reflect your config file:
 
-```docker run -p 127.0.0.1:22222:22 -p 127.0.0.1:27017:27017 -v `pwd`/results:/etc/Pollenisator/files/results -d allinone-pollenisator```
+```docker run -p 127.0.0.1:<SFTP_PORT>:22 -p 127.0.0.1:<MONGO_PORT>:27017 -v `pwd`/results:/etc/Pollenisator/files/results -d allinone-pollenisator```
 
 
 You are good to go =)
@@ -37,15 +45,15 @@ Then run it
 
 Connect to the server with:
 * Host : 127.0.0.1
-* Mongo Port : 27017
+* Mongo Port : <MONGO_PORT>
 * SSL : Uncheck
 * Mongo username : _empty_
 * Mongo password : _empty_
-* SFTP Port : 22222
-* SFTP username : <SFTP_PORT>
+* SFTP Port : <SFTP_PORT>
+* SFTP username : pollenisator
 * SFTP password : pollenisator123
 
-**Note:** replace `<SFTP_PORT>` with the port exposed in the docker run command (22222 in this doc),
+**Note:** replace `<MONGO_PORT>` and `<SFTP_PORT>` with the port exposed in the docker run command (22222 and 27017 in this doc),
 
 If it is the first run, accept when a popup asks you to import the default command set.
 
