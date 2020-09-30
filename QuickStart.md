@@ -22,7 +22,7 @@ Build the AllInOne docker:
 
 Run the docker and allow docker to access your graphical session:
 
-`docker run -p 127.0.0.1:22222:22 -p 127.0.0.1:27017:27017 -v `pwd`/results:/etc/Pollenisator/files/results -d allinone-pollenisator`
+```docker run -p 127.0.0.1:22222:22 -p 127.0.0.1:27017:27017 -v `pwd`/results:/etc/Pollenisator/files/results -d allinone-pollenisator```
 
 
 You are good to go =)
