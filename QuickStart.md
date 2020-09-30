@@ -4,7 +4,35 @@
 
 **Warning 2**: This section name should be easy start, not quick start. The docker is quite slow to build as it will have to install a set of security tool as well as a mongo and sftp server. (6 minutes with a high speed fiber connection)
 
-## Install Server
+## All in one docker
+
+Clone the repo if not already done:
+
+`$ git clone https://github.com/AlgoSecure/Pollenisator`
+
+Go to All in one directory
+
+`$ cd Pollenisator/AllInOne`
+
+Build the AllInOne docker:
+
+`$ docker build -t allinone-pollenisator .`
+
+Install x11 xserver utils to 
+`$ sudo apt-get install x11-xserver-utils`
+
+Run the docker and allow docker to access your graphical session:
+
+```
+xhost +local:docker
+docker run --env="DISPLAY" --volume="$HOME/.Xauthority:/root/.Xauthority:rw" -v /tmp/.X11-unix/X0:/tmp/.X11-unix/X0 -d allinone-pollenisator
+```
+
+You are good to go =)
+
+## Separate dockers
+
+### Install Server
 
 Install the [server (docker mode)](https://github.com/Algosecure/Pollenisator/wiki/Install-Server)
 
@@ -12,7 +40,7 @@ And run it with the following command and replace `<SFTP_PORT>` with any availab
 
 `$ docker run -p <SFTP_PORT>:22 -p 27017:27017 -d pollenisatorserver`
 
-## Install worker
+### Install worker
 
 Install the [worker (docker mode)](https://github.com/Algosecure/Pollenisator/wiki/Install-Workers)
 
@@ -44,7 +72,7 @@ Then, run the worker
 
 `$ ./startWorker.sh`
 
-## Install and run the client
+### Install and run the client
 
 In another terminal, go to the pollenisator folder and [install the client](https://github.com/Algosecure/Pollenisator/wiki/Install-Client)
 
