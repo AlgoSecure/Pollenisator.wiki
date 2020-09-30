@@ -18,7 +18,7 @@ Build the AllInOne docker:
 
 `$ docker build -t allinone-pollenisator .`
 
-Install x11 xserver utils to 
+Install x11 xserver utils
 `$ sudo apt-get install x11-xserver-utils`
 
 Run the docker and allow docker to access your graphical session:
