@@ -6,6 +6,8 @@
 
 ## All in one docker
 
+### Install docker hosting server+worker
+
 Clone the repo if not already done:
 
 `$ git clone https://github.com/AlgoSecure/Pollenisator`
@@ -18,17 +20,34 @@ Build the AllInOne docker:
 
 `$ docker build -t allinone-pollenisator .`
 
-Install x11 xserver utils
-`$ sudo apt-get install x11-xserver-utils`
-
 Run the docker and allow docker to access your graphical session:
 
-```
-xhost +local:docker
-docker run --env="DISPLAY" -v "`pwd`/results":/etc/Pollenisator/files/results --volume="$HOME/.Xauthority:/root/.Xauthority:rw" -v /tmp/.X11-unix/X0:/tmp/.X11-unix/X0 -d allinone-pollenisator
-```
+```docker run -p 127.0.0.1:22222:22 -p 127.0.0.1:27017:27017 -v `pwd`/results:/etc/Pollenisator/files/results -d allinone-pollenisator```
+
 
 You are good to go =)
+
+### Install and run the client
+
+In another terminal, go to the pollenisator folder and [install the client](https://github.com/Algosecure/Pollenisator/wiki/Install-Client)
+
+Then run it
+
+`$ python3 pollenisator.py`
+
+Connect to the server with:
+* Host : 127.0.0.1
+* Mongo Port : 27017
+* SSL : Uncheck
+* Mongo username : _empty_
+* Mongo password : _empty_
+* SFTP Port : 22222
+* SFTP username : <SFTP_PORT>
+* SFTP password : pollenisator123
+
+**Note:** replace `<SFTP_PORT>` with the port exposed in the docker run command (22222 in this doc),
+
+If it is the first run, accept when a popup asks you to import the default command set.
 
 ## Separate dockers
 
@@ -71,25 +90,3 @@ And edit the config/client.cfg file with the following informations
 Then, run the worker
 
 `$ ./startWorker.sh`
-
-### Install and run the client
-
-In another terminal, go to the pollenisator folder and [install the client](https://github.com/Algosecure/Pollenisator/wiki/Install-Client)
-
-Then run it
-
-`$ python3 pollenisator.py`
-
-Connect to the server with:
-* Host : 127.0.0.1 if the docker was run on your machine
-* Mongo Port : 27017
-* SSL : Uncheck
-* Mongo username : _empty_
-* Mongo password : _empty_
-* SFTP Port : <SFTP_PORT>
-* SFTP username : pollenisator
-* SFTP password : pollenisator123
-
-**Note:** replace `<SFTP_PORT>` with the port given in the server build
-
-If it is the first run, accept when a popup asks you to import the default command set.
