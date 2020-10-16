@@ -6,16 +6,18 @@ On each worker you want to start
 
 If the mongo database runs on localhost you have to run
 
-`$ docker run --net=host -ti pollenisator /bin/bash`
+`$ docker run --net=host -v `pwd`/../:/home/Pollenisator/ -ti pollenisator /bin/bash`
 
 `$ ./startWorker`
 
 Otherwise, use those commands:
 
-`$ docker run -ti pollenisator /bin/bash`
+`$ docker run -v `pwd`/../:/home/Pollenisator/ -ti pollenisator /bin/bash`
 
 `$ ./startWorker`
 
-# Manually installed
+# Manually installed tools
+
+Just start celery using
 
 `$ ./startWorker.sh`
