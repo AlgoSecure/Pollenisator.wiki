@@ -26,7 +26,7 @@ Choose 2 free ports on your localhost for SFTP and mongo protocol (default 2222 
 
 Run the docker, replace <SFTP_PORT> and <MONGO_PORT> to whatever you want:
 
-```docker run -p 127.0.0.1:<SFTP_PORT>:22 -p 127.0.0.1:<MONGO_PORT>:27017 -v `pwd`/results:/home/Pollenisator/results -d allinone-pollenisator```
+```docker run -p 127.0.0.1:<SFTP_PORT>:22 -p 127.0.0.1:<MONGO_PORT>:27017 -v `pwd`/../:/home/Pollenisator/ -d allinone-pollenisator```
 
 
 You are good to go =)
@@ -69,27 +69,7 @@ Install the [worker (docker mode)](https://github.com/Algosecure/Pollenisator/wi
 
 Then run it 
 
-`$ docker run ---net=host -ti pollenisator /bin/bash`
-
-And edit the config/client.cfg file with the following informations
-
-`$ nano config/client.cfg`
-
-```
-{
-"host":"127.0.0.1",
-"mongo_port":"27017",
-"sftp_port":"<SFTP_PORT>",
-"ssl":"False",
-"user":"",
-"password":"",
-"sftp_user":"pollenisator",
-"sftp_password":"<SFTP_PASSWORD>"
-}
-
-```
-
-**Note:** replace `<SFTP_PORT>` and `<SFTP_PASSWORD>`  with the port and SSHPASSWORD given in the server build
+`$ docker run ---net=host -v `pwd`/../:/home/Pollenisator/ -ti pollenisator /bin/bash`
 
 Then, run the worker
 
