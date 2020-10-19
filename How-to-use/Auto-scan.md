@@ -29,7 +29,8 @@ Open the **"Scan"** tab menu
 ![scan](uploads/2a16a51b624d845040081fdb5fbe926b/scan.png)
 
 Every worker running will appear there. The set of tools installed on one worker will appear below there hostname.
-The line "Laking commands" shows every command that no worker know how to execute them. Those could be then launched locally if you have registered them on your client `config/tools.d` directory
+A "validation" mark will be in front of workers by default. It means they will be used for auto scan.
+If for some reasons you do not want a docker to be used for your current audit, double click on it. It will be unusable for your current database and a red cross will replace the validation mark. Double click on it again to reinclude it.
 
 # Step 6 : Launch automatic scan
 
