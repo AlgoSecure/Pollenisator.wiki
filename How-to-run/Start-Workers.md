@@ -14,7 +14,7 @@ Otherwise, use those commands:
 
 ```$ docker run -v `pwd`/../:/home/Pollenisator/ -ti pollenisator /bin/bash```
 
-`$ ./startWorker`
+`$ cd Pollenisator && ./startWorker`
 
 # Manually installed tools
 
