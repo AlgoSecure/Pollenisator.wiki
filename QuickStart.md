@@ -26,7 +26,7 @@ Choose 2 free ports on your localhost for SFTP and mongo protocol (default 2222 
 
 Run the docker, replace <SFTP_PORT> and <MONGO_PORT> to whatever you want:
 
-```docker run -p 127.0.0.1:<SFTP_PORT>:22 -p 127.0.0.1:<MONGO_PORT>:27017 -v `pwd`/../:/home/Pollenisator/ -d allinone-pollenisator```
+```docker run -p 127.0.0.1:<SFTP_PORT>:22 -p 127.0.0.1:<MONGO_PORT>:27017 -d allinone-pollenisator```
 
 
 You are good to go =)
