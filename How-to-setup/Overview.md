@@ -4,19 +4,22 @@ This setup guide was originally redacted on ubuntu 16.04 /18.04
 
 ## Lexic
 
-* Worker : A worker is a docker / computer where all the tools you want to run are installed. Those worker will launch them on the target and send the resulting data to the server. The name 'worker' comes from the use of celery for this part.
+* Server : The server is the pollenisator API connected to a mongo database
 
-* Server : The server is just a mongo database and a SFTP server. Datas are stored in the database and files are kept in the SFTP directory.
+* Client : For now it is the pollenisatorGUI python client. It interacts with the API to launch tools and get data. It can launch a worker docker for you
 
-* Client : A client is an instance of pollenisator.py. It interacts with the server to launch tools and get data.
+* Worker : A worker is a docker / computer where all the tools you want to run are installed. Those worker will launch them on the target and send the resulting data to the server.
+
 
 ## Architecture Overview
 
 ![architecture](uploads/b91dfd7aa8cd738f86dbae51b8fc3194/architecture.png)
 
-There can be 1 or + workers, 1 or + pollenisator client and 1 mongo back end
-The mongo database and sftp server can be setup with docker or manually installed on windows/linux (linux recommanded)
+There can be 1 or + workers, 1 or + pollenisator client connected to 1 server
+The server can be docker installed in which case the mongo database will be inside the docker.
 
-Worker(s) will run the commands in the queue. You can install the tools you want and do some configuration or use the docker file given.
+Worker(s) can run the command that are ready to fire and push results to the server.
 
-Pollenisator client will check what command are ready to fire accordingly to a bunch of settings and present to everyone connected the results of the scans.
+The server will analyze the data using its plugins and edit/add objects in the database.
+
+Then the clients will be informed to update through the socketio module and will refresh.
