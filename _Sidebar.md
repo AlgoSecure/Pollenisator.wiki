@@ -6,14 +6,20 @@
 
 * **How to setup**
   * [Overview](https://github.com/Algosecure/Pollenisator/wiki/Overview)
-  * Install Server Manually
-    * [Manual API install](https://github.com/Algosecure/Pollenisator/wiki/Install-API)
+  * Install Server
+    * [Docker Mongo&SFTP install](https://github.com/Algosecure/Pollenisator/wiki/Install-Server)
     * [Manual Mongo install](https://github.com/Algosecure/Pollenisator/wiki/Install-Mongo)
+    * [Manual SFTP install](https://github.com/Algosecure/Pollenisator/wiki/Install-SFTP)
   * [Install Client](https://github.com/Algosecure/Pollenisator/wiki/Install-Client)
+  * Install Workers
+    * [Docker Install Workers ](https://github.com/Algosecure/Pollenisator/wiki/Install-Workers)
+    * [Manual Install Workers ](https://github.com/Algosecure/Pollenisator/wiki/Manual)
   * [Configuration](https://github.com/Algosecure/Pollenisator/wiki/Configuration)
 
 * **How to run**
   * [Start server](https://github.com/Algosecure/Pollenisator/wiki/Start-Server)
+  * [Start workers](https://github.com/Algosecure/Pollenisator/wiki/Start-Workers)
+  * [Start clients](https://github.com/Algosecure/Pollenisator/wiki/Start-Clients)
 
 * **How to use**
   * [Create a new database](https://github.com/Algosecure/Pollenisator/wiki/Create-Database)
