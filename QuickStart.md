@@ -25,12 +25,7 @@ You are good to go =) navigate to http://localhost:<DESIRED_PORT>/ and you shoul
 
 In order to use pollenisator, you will need a client to interact easily with the API.
 
-A GUI can be found with a dedicated wiki here (https://github.com/AlgoSecure/PollenisatorGUI)
+A GUI can be found with a dedicated wiki here https://github.com/AlgoSecure/PollenisatorGUI
 
 
-### Install worker
-
-Workers are optional but help quickstart the use of tools from the GUI as the worker docker comes with many tools pre-configured
-
-The Worker repository with a dedicated wiki is here (https://github.com/fbarre96/PollenisatorWorker/)
 
