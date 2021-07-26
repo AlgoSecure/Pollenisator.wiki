@@ -1,76 +1,36 @@
 # Quick start
 
-**Warning**: Server docker install is not safe to use if exposed to malicious attackers. The database is not password protected so anyone that can connect to your docker will be able to execute code in the docker and see the results of any security tool done previously on this worker.
+*Warning* : the docker install provide a default weak admin password, you must change it as soon as possible using a pollenisator client like https://github.com/AlgoSecure/PollenisatorGUI
 
-**Warning 2**: This section name should be easy start, not quick start. The docker is quite slow to build as it will have to install a set of security tool as well as a mongo and sftp server. (6 minutes with a high speed fiber connection)
 
-## All in one docker
+## Server docker
 
-### Install docker hosting server+worker
+### Install docker hosting pollenisator API
 
 Clone the repo if not already done:
 
-`$ git clone https://github.com/AlgoSecure/Pollenisator`
+`$ git clone https://github.com/AlgoSecure/Pollenisator && cd Pollenisator`
 
-Go to All in one directory
+Build the docker in Pollenisator folder:
 
-`$ cd Pollenisator/AllInOne`
+`$ docker build -t pollenisatorapi . `
 
+Run the docker and choose the port that will be listening:
 
+`$ docker run -p <DESIRED_PORT>:5000 -d pollenisatorapi`
 
-Build the AllInOne docker:
-
-`$ docker build -t allinone-pollenisator .`
-
-Choose 2 free ports on your localhost for SFTP and mongo protocol (default 2222 and 27017).
-
-Run the docker, replace <SFTP_PORT> and <MONGO_PORT> to whatever you want:
-
-```docker run -p 127.0.0.1:<SFTP_PORT>:22 -p 127.0.0.1:<MONGO_PORT>:27017 -d allinone-pollenisator```
-
-
-You are good to go =)
+You are good to go =) navigate to http://localhost:<DESIRED_PORT>/ and you should see "*Api working*"
 
 ### Install and run the client
 
-In another terminal, go to the pollenisator folder and [install the client](https://github.com/Algosecure/Pollenisator/wiki/Install-Client)
+In order to use pollenisator, you will need a client to interact easily with the API.
 
-Then run it
+A GUI can be found with a dedicated wiki here (https://github.com/AlgoSecure/PollenisatorGUI)
 
-`$ python3 pollenisator.py`
-
-Connect to the server with:
-* Host : 127.0.0.1
-* Mongo Port : <MONGO_PORT>
-* SSL : Uncheck
-* Mongo username : _empty_
-* Mongo password : _empty_
-* SFTP Port : <SFTP_PORT>
-* SFTP username : pollenisator
-* SFTP password : pollenisator123
-
-**Note:** replace `<MONGO_PORT>` and `<SFTP_PORT>` with the port exposed in the docker run command,
-
-If it is the first run, accept when a popup asks you to import the default command set.
-
-## Separate dockers
-
-### Install Server
-
-Install the [server (docker mode)](https://github.com/Algosecure/Pollenisator/wiki/Install-Server)
-
-And run it with the following command and replace `<SFTP_PORT>` with any available port on your machine.
-
-`$ docker run -p <SFTP_PORT>:22 -p 27017:27017 -d pollenisatorserver`
 
 ### Install worker
 
-Install the [worker (docker mode)](https://github.com/Algosecure/Pollenisator/wiki/Install-Workers)
+Workers are optional but help quickstart the use of tools from the GUI as the worker docker comes with many tools pre-configured
 
-Then run it 
+The Worker repository with a dedicated wiki is here (https://github.com/fbarre96/PollenisatorWorker/)
 
-`$ docker run ---net=host -v `pwd`/../:/home/Pollenisator/ -ti pollenisator /bin/bash`
-
-Then, run the worker
-
-`$ ./startWorker.sh`
